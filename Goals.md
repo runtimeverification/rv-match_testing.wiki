@@ -7,8 +7,8 @@
 [completed - gcc] 7. Get a test working for `cFE`.  
 [complete] 8. Get a job going on the `jenkins` machine.  
 [priority overridden by 12] 9. Write a script which produces set {projects which build scripts have been updated since their last run}.  
-[todo] 10. There are multiple individual tests that can be done individually for projects like {`cFE`, `spin`}. The scripts should be able to handle reporting results for more than just one test.  
+[complete] 10. There are multiple individual tests that can be done individually for projects like {`cFE`, `spin`}. The scripts should be able to handle reporting results for more than just one test.  
 [updated to 14] 11. Work out build dependencies that don't work on Jenkins but do work locally on my personal VM.  
 [complete] 12. Separate build and tests so build doesn't need to be redone for each test.  
-[todo Part A, Part B cancelled - using conditionals instead] 13. Create default _extract() and _extract_tests() in prepare.sh so not every script needs them. Also, allow for _build_gcc() and _build_kcc() functions to exist and be checked so the project can prioritize them over the generic _build() function.  
+[see issue 8] 13. Create default _extract() and _extract_tests() in prepare.sh so not every script needs them. Also, allow for _build_gcc() and _build_kcc() functions to exist and be checked so the project can prioritize them over the generic _build() function.  
 [complete - but lxc] 14. Set Docker up on Jenkins so all builds can actually work there. (See 11)  
